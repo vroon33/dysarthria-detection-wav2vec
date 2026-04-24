@@ -4,9 +4,9 @@ Dataset/
 cache_files/
 Papers/
 Resources/
+Submission/
 ICASSP_2020_Support/
 *.pdf
-!Submission/SSP-Dysarthria-Final-Slides.pdf
 *.pptx
 *.ppt
 *.zip
